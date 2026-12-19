@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101b2b">
+<meta name="description" content="TaskHarbor is a digital solutions studio for businesses that need to fix, build, improve or promote their online operations.">
+<meta property="og:title" content="TaskHarbor — Practical digital solutions">
+<meta property="og:description" content="Tell us what needs fixing, improving, building or promoting.">
+<title>TaskHarbor — Practical digital solutions</title>
+<style>
+:root{--navy:#101b2b;--ink:#15263b;--muted:#617187;--paper:#f4f7fa;--white:#fff;--teal:#83e3d8;--line:#e3eaf0;--radius:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+header{height:78px;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100% - 1160px)/2));background:#fbfcfd;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:850;letter-spacing:-.7px}.mark{display:grid;place-items:center;width:35px;height:35px;border-radius:11px;background:var(--navy);color:var(--teal)}nav{display:flex;align-items:center;gap:27px;color:#5c6c80;font-size:13px;font-weight:700}.navbtn,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:11px;padding:12px 18px;font-size:13px;font-weight:800}.navbtn{border:1px solid #dce4eb}.btn{background:var(--navy);color:white;gap:16px}.btn span{color:var(--teal)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center;min-height:570px;padding:74px 0}.eyebrow{color:#0b938b;text-transform:uppercase;letter-spacing:1.8px;font-weight:850;font-size:11px;margin:0 0 18px}.hero h1{font-size:clamp(43px,6vw,73px);line-height:1.02;letter-spacing:-3.5px;margin:0 0 24px}.hero h1 em,h2 em{font-style:normal;color:#0b938b}.lead{max-width:570px;color:var(--muted);font-size:17px;line-height:1.85}.actions{display:flex;gap:22px;align-items:center;margin-top:30px}.subtle{font-size:13px;font-weight:800;color:#506074}.trust{display:flex;gap:12px;flex-wrap:wrap;margin-top:44px;color:#8491a1;font-size:10px;font-weight:750}.trust i{width:3px;height:3px;background:#aeb9c5;border-radius:50%;align-self:center}
+.visual{min-height:390px;display:grid;place-items:center;position:relative}.ring{position:absolute;border:1px solid #dce5eb;border-radius:50%;width:330px;height:330px}.ring:after{content:"";position:absolute;inset:42px;border:1px dashed #cbd9df;border-radius:50%}.core{z-index:1;width:150px;height:150px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-content:center;text-align:center;box-shadow:0 25px 70px #15263b33}.core b{font-size:20px;line-height:1.15}.core small{color:#b2c0cc;margin-top:8px}.orbit{position:absolute;z-index:2;padding:12px 16px;background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px #14283a12;font-size:12px;font-weight:850}.o1{top:30px;left:calc(50% - 40px)}.o2{right:0;top:47%}.o3{bottom:24px;left:calc(50% - 38px)}.o4{left:0;top:47%}
+.band{background:var(--navy);color:white}.band .wrap{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.band small{color:var(--teal);font-size:10px;font-weight:850;letter-spacing:1.3px}.band strong{font-size:12px;color:#dbe4ec}
+section.pad{padding:95px 0}.heading{max-width:690px;margin-bottom:40px}.heading h2,.process h2,.contact h2{font-size:clamp(34px,4.5vw,50px);line-height:1.1;letter-spacing:-2px;margin:0 0 16px}.heading>p:last-child{color:var(--muted);max-width:600px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:25px;border:1px solid var(--line);border-radius:17px;background:white;min-height:235px}.card .no{font-size:10px;font-weight:850;color:#8795a5;letter-spacing:1.5px}.card h3{font-size:19px;letter-spacing:-.5px;margin:14px 0 8px}.card p{font-size:12px;color:#718094;line-height:1.8;margin:0}.note{margin-top:22px;font-size:11px;color:#758398;line-height:1.8}
+.process{background:#eaf0f4}.steps{max-width:790px;display:grid;gap:0}.step{display:grid;grid-template-columns:48px 1fr;gap:18px;padding:20px 0;border-bottom:1px solid #d5dfe7}.step>span{height:38px;width:38px;border-radius:50%;display:grid;place-items:center;background:white;color:#078f88;font-size:12px;font-weight:850}.step h3{font-size:16px;margin:0 0 5px}.step p{font-size:12px;color:#758398;margin:0}
+.org{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.role{background:#fff;border:1px solid var(--line);border-radius:14px;padding:17px}.role b{display:block;font-size:13px}.role small{color:#718094;font-size:11px}.status{display:inline-block;margin-top:12px;font-size:9px;font-weight:900;letter-spacing:1px;color:#93691d;background:#fff4d9;padding:5px 8px;border-radius:99px}
+.contact .panel{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;background:var(--navy);padding:45px;border-radius:24px;color:white}.contact .eyebrow{color:var(--teal)}.contact p{color:#adbdcc;font-size:13px}.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form label{font-size:11px;font-weight:750;color:#d8e3ec;display:flex;flex-direction:column;gap:6px}.form input,.form select,.form textarea{width:100%;padding:11px 12px;border-radius:8px;border:1px solid #ffffff33;background:#172a40;color:white;font:inherit;font-size:12px}.form input::placeholder,.form textarea::placeholder{color:#a1afbd}.form .full{grid-column:1/-1}.form button{border:0;cursor:pointer}.form small{color:#adbdcc;font-size:10px;line-height:1.6}
+footer{padding:32px 0;background:#fbfcfd;border-top:1px solid var(--line);color:#8793a1;font-size:10px}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:55px 0}.visual{min-height:320px}.grid{grid-template-columns:repeat(2,1fr)}.org{grid-template-columns:repeat(2,1fr)}.contact .panel{grid-template-columns:1fr;gap:20px}.band .wrap{justify-content:center;padding:18px 0}}
+@media(max-width:560px){.wrap{width:calc(100% - 34px)}header{height:68px;padding:0 17px}nav{gap:10px}nav a:not(.navbtn){display:none}.hero h1{font-size:48px}.actions{align-items:flex-start;flex-direction:column}.visual{transform:scale(.88);margin:-15px 0}.ring{width:300px;height:300px}.grid{grid-template-columns:1fr}.org{grid-template-columns:1fr 1fr}section.pad{padding:66px 0}.contact .panel{padding:28px 20px}.form{grid-template-columns:1fr}.form .full{grid-column:auto}footer .wrap{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="#top"><span class="mark">T</span>TaskHarbor</a><nav><a href="#services">Services</a><a href="#model">How we work</a><a class="navbtn" href="#contact">Request help ↗</a></nav></header>
+<main id="top">
+<div class="wrap hero">
+<div><p class="eyebrow">A practical digital solutions studio</p><h1>What needs fixing<br><em>in your business?</em></h1><p class="lead">Websites, marketing, content, research and smarter workflows. Tell us what is slowing you down. We’ll review the problem and propose a practical next step.</p><div class="actions"><a class="btn" href="#contact">Tell us what you need <span>→</span></a><a class="subtle" href="#services">Explore services ↓</a></div><div class="trust"><span>Clear scope before work starts</span><i></i><span>Honest capability checks</span><i></i><span>Owner-reviewed at launch</span></div></div>
+<div class="visual" aria-label="Illustration of digital services"><div class="ring"></div><div class="core"><b>Your<br>business</b><small>One request</small></div><div class="orbit o1">✦ Fix</div><div class="orbit o2">↗ Grow</div><div class="orbit o3">▦ Build</div><div class="orbit o4">✎ Create</div></div>
+</div>
+<div class="band"><div class="wrap"><small>ONE STARTING POINT FOR DIGITAL WORK</small><strong>Fix a problem.</strong><strong>Reach more customers.</strong><strong>Build something useful.</strong></div></div>
+<section class="pad wrap" id="services"><div class="heading"><p class="eyebrow">What we can help with</p><h2>Many needs. <em>One starting point.</em></h2><p>Describe your outcome, even if it does not fit a listed category. We assess each request and confirm scope, price and delivery plan before work begins.</p></div>
+<div class="grid">
+<article class="card"><span class="no">01 / FIX</span><h3>Repair & improve</h3><p>Website content updates, basic SEO reviews, online-profile improvements, broken-workflow diagnosis and content clean-up.</p></article>
+<article class="card"><span class="no">02 / PROMOTE</span><h3>Reach more people</h3><p>Social content plans, campaign concepts, captions, email copy, product descriptions and promotional material.</p></article>
+<article class="card"><span class="no">03 / BUILD</span><h3>Create digital tools</h3><p>Simple landing pages, information websites, enquiry forms, spreadsheets and lightweight business automations.</p></article>
+<article class="card"><span class="no">04 / GROW</span><h3>Research & plan</h3><p>Competitor reviews, market research, customer-journey reviews, operations analysis and practical action plans.</p></article>
+<article class="card"><span class="no">05 / CREATE</span><h3>Prepare business material</h3><p>Presentations, proposals, reports, business profiles, CVs, product copy and structured documents.</p></article>
+<article class="card"><span class="no">06 / CUSTOM</span><h3>Something different?</h3><p>Tell us what you want to achieve. We will assess whether we can deliver it or whether a specialist is required.</p></article>
+</div><p class="note"><b>Specialist work:</b> We do not present AI output as licensed legal, medical, tax or regulated financial advice. We do not promise search rankings, sales or guaranteed outcomes.</p></section>
+<section class="pad process" id="model"><div class="wrap"><div class="heading"><p class="eyebrow">A clear customer journey</p><h2>From problem to <em>practical outcome.</em></h2><p>We keep each project scoped and checked. The company is currently at its launch stage, with enquiries reviewed by the owner.</p></div><div class="steps">
+<div class="step"><span>01</span><div><h3>Tell us what is needed</h3><p>Describe the problem, desired result, deadline and any public links.</p></div></div>
+<div class="step"><span>02</span><div><h3>We assess and propose</h3><p>We identify missing information, prepare a scope and estimate, or explain why the request is outside our capabilities.</p></div></div>
+<div class="step"><span>03</span><div><h3>Approve before work</h3><p>You approve the deliverables, price, timeline and exclusions before paid work starts.</p></div></div>
+<div class="step"><span>04</span><div><h3>Check and deliver</h3><p>Work is reviewed for completeness and accuracy, then handed over with clear notes.</p></div></div>
+</div></div></section>
+<section class="pad wrap"><div class="heading"><p class="eyebrow">The planned AI company</p><h2>A team structure built for <em>responsible autonomy.</em></h2><p>These are planned agent roles, not claims that a live workforce is already operating. Live status will be shown only after each service is deployed and tested.</p></div><div class="org">
+<div class="role"><b>AI CEO</b><small>Strategy and company goals</small><div class="status">PLANNED</div></div>
+<div class="role"><b>AI COO</b><small>Task routing and delivery</small><div class="status">PLANNED</div></div>
+<div class="role"><b>AI CTO</b><small>Technology and reliability</small><div class="status">PLANNED</div></div>
+<div class="role"><b>AI Finance</b><small>Ledger and profit controls</small><div class="status">PLANNED</div></div>
+<div class="role"><b>AI Marketing</b><small>Campaign drafts and analysis</small><div class="status">PLANNED</div></div>
+<div class="role"><b>AI Sales</b><small>Proposal drafts and CRM</small><div class="status">PLANNED</div></div>
+<div class="role"><b>AI Delivery</b><small>Build and produce work</small><div class="status">PLANNED</div></div>
+<div class="role"><b>AI Quality</b><small>Evidence and review gates</small><div class="status">PLANNED</div></div>
+</div><p class="note">No automated customer messaging, payments, purchasing, client-account access or production code changes are active on this site.</p></section>
+<section class="pad contact" id="contact"><div class="wrap panel"><div><p class="eyebrow">Start with the problem</p><h2>What do you need<br><em>help with?</em></h2><p>Complete the form and your email application will open with the details prepared. Review and send it yourself. The website does not store your enquiry.</p><p><b>Launch status:</b> founder-reviewed enquiries; autonomous agents are not yet live.</p></div>
+<form class="form" id="enquiry">
+<label>Your name<input name="name" required maxlength="100" autocomplete="name" placeholder="Your name"></label>
+<label>Business / organisation<input name="business" maxlength="120" placeholder="Optional"></label>
+<label class="full">Reply email or contact method<input name="reply" required maxlength="160" placeholder="How should we contact you?"></label>
+<label class="full">Service area<select name="service" required><option value="" disabled selected>Select one</option><option>Website / online presence</option><option>Marketing / promotion</option><option>Documents / content</option><option>Research / business planning</option><option>Automation / digital tools</option><option>Something else</option></select></label>
+<label class="full">Describe the problem<textarea name="details" rows="4" minlength="20" maxlength="3000" required placeholder="What is happening and what result would help?"></textarea></label>
+<label class="full">Deadline or public link<input name="deadline" maxlength="300" placeholder="Optional"></label>
+<button class="btn full" type="submit">Prepare enquiry email <span>→</span></button>
+<small class="full" id="form-status" role="status">Your email app will open with the enquiry draft. Nothing is submitted until you press Send in your email app. Do not include passwords or financial credentials.</small>
+</form></div></section>
+</main>
+<footer><div class="wrap"><strong>TaskHarbor · Practical digital solutions</strong><span>Working brand; name and domain availability not yet verified.</span><span>© <span id="year"></span> TaskHarbor. No AI workforce is currently live.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('enquiry').addEventListener('submit',e=>{
+ e.preventDefault();const f=e.currentTarget;if(!f.reportValidity())return;
+ const d=new FormData(f);const fields=[['Name',d.get('name')],['Business',d.get('business')||'Not provided'],['Reply contact',d.get('reply')],['Service',d.get('service')],['Details',d.get('details')],['Deadline / link',d.get('deadline')||'Not provided']];
+ const body=fields.map(([k,v])=>k+':\n'+String(v).trim()).join('\n\n');
+ const email='mirfan.chillasi@gmail.com';
+ const subject='TaskHarbor enquiry — '+d.get('service');
+ document.getElementById('form-status').textContent='Opening your email app. Review the draft and press Send there; the enquiry is not sent or stored by this website.';
+ location.href='mailto:'+encodeURIComponent(email)+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
+</script>
+</body></html>
