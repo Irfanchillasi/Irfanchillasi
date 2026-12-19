@@ -2,6 +2,10 @@
 
 - [x] Static public website source prepared.
 - [x] Owner-controlled cost and reinvestment policy written.
+- [x] Introductory $10-$20 fixed-scope offers displayed.
+- [x] Owner-provided Easypaisa number displayed for manual transfer only.
+- [ ] Confirm the Easypaisa number belongs to an account approved for business collections before accepting customer funds.
+- [ ] Apply for Easypaisa merchant onboarding and request payment-link/QR features for automated verified checkout.
 - [ ] Deploy public static site and verify it is live.
 - [ ] Replace provisional working name after availability checks.
 - [ ] Set up dedicated business email, privacy notice and business contact process.
