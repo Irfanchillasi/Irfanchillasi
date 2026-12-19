@@ -5,6 +5,8 @@ This is the first public-facing static website for a founder-led digital solutio
 ## Current state
 - Static storefront with six service areas and an enquiry form.
 - The enquiry form opens the visitor's email application with a prepared email. The visitor must review and send; this static website does not store enquiries.
+- Introductory prices: $10 minor correction, $15 five social captions, $20 basic one-page landing page, all with strict scope and written quote.
+- Easypaisa destination displayed publicly at the owner's request: +92 333 5077455. Manual transfer only; no automated checkout, payment verification or merchant integration. Confirm receipt manually before starting work.
 - The email is the address already published on the connected GitHub profile. Replace it with a dedicated business inbox before scaling.
 - Owner console, persistent CRM, AI agents, scheduler and always-on worker are **not deployed**.
 - No automated outreach, customer work, payment collection, paid model calls or spending is active.
